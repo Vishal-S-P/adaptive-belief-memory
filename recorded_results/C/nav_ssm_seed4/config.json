@@ -1,0 +1,17 @@
+{
+  "model": "ssm",
+  "seed": 4,
+  "steps": 2000000,
+  "episodes": 100,
+  "reuse": false,
+  "env": {
+    "lengths": {
+      "mode": "fixed",
+      "min": 1,
+      "max": 5
+    },
+    "num_corridors": 5,
+    "penalty": -0.01,
+    "goal_reward": 1.0
+  }
+}

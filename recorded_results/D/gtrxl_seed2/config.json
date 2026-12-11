@@ -1,0 +1,33 @@
+{
+  "model": "gtrxl",
+  "task": "volatile",
+  "seed": 2,
+  "steps": 2000000,
+  "horizon": 64,
+  "envs": 128,
+  "minibatch_envs": 32,
+  "epochs": 4,
+  "eval_every": 10,
+  "lr": 0.0003,
+  "gamma": 0.99,
+  "lam": 0.95,
+  "clip": 0.2,
+  "ent": 0.01,
+  "vf": 0.5,
+  "nu": 0.001,
+  "task_config": {
+    "name": "volatile",
+    "horizon": 64,
+    "q": 0.7,
+    "glimpse": 0.5,
+    "epsilon_min": 0.005,
+    "epsilon_max": 0.05,
+    "epsilon": null,
+    "drift": false,
+    "drift_low": 0.003,
+    "drift_high": 0.1,
+    "drift_period": 32,
+    "corridors": 5,
+    "length": 5
+  }
+}

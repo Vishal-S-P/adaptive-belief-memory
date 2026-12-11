@@ -1,0 +1,38 @@
+Table 1 campaign: PPO-LSTM, GTrXL baseline, GTrXL cue-reset
+
+Matrix: Fixed/Uniform x max length 5/10 x corridor count 1/3/5/10 x seeds 0..4 x three treatments = 240 runs.
+Budget: PPO-LSTM 2,000,000 requested steps (977 complete rollouts = 2,000,896); GTrXL 122 updates = 1,998,848 steps. Original batch sizes/epochs/architectures retained. No mixed precision or multi-job-per-GPU changes.
+One independent process per GPU, eight concurrent slots; one CPU BLAS thread per process. Queue proceeds without the chat remaining open. Scheduler pauses further dispatch after three failed jobs, preserves logs, and lets already-running jobs finish. Failed jobs are never counted as zero-success results.
+
+Cue reset: optional top-level cue_reset flag, false in baseline. Detect onset of either cue bit, not a change in cue direction. Reset memory and its position counter BEFORE encoding a new cue. Do not repeatedly clear while waiting at an entrance. Episode resets already clear memory. Clone old memory segments and retain their buffer mapping before clearing; use the same boundary for PPO replay and bootstrap values. Evaluation uses the same cue detection and memory window as collection. No privileged environment information is used to trigger resets.
+
+Shared corrections relative to handoff:
+- GTrXL causal mask excludes current slot to prevent PPO replay seeing the newly written representation. Fully masked attention weights are zeroed, preventing future-memory leakage with empty histories. Both baseline and intervention receive this correction.
+- GTrXL validation uses collection's memory window/index convention; the old variable-width validation window differed in position encoding.
+- GTrXL GAE ends at termination OR timeout, avoiding cross-episode advantage leakage. Existing zero-bootstrap-at-timeout convention retained.
+- PPO-LSTM Uniform workers receive the requested min/max directly. The handoff sampled a random maximum once per worker.
+- Environment RNG is instance-local, identical implementation in both algorithms.
+- Evaluation uses actual requested regime, true full-episode success, per-episode fixed seeds, and preserves training RNG state. The handoff LSTM callback forced fixed lengths and did not save numeric scores.
+These are corrected baselines, not a claim of byte-for-byte author-code reproduction; original handoff is retained separately.
+
+Evaluation:
+Selection: 100 episodes every 10 updates and at training end, seeds 400000..400099. Best checkpoint chosen by success (strict improvement; first checkpoint wins ties).
+Held-out: best and final checkpoints each evaluated on 100 episodes, seeds 500000..500099. Same seed sets across all treatments and training seeds. Training seeds 0..4 are independent. Report mean and sample standard error across TRAINING seeds, never pool episodes as independent runs.
+LSTM evaluation deterministic actions; GTrXL stochastic actions with per-episode RNG seeding, preserving each handoff's action-selection convention. Both transformer treatments use identical convention.
+Primary endpoint: best checkpoint held-out success. Final checkpoint held-out success is secondary. Paired intervention delta compares matching training seeds. No cross-setting generalization sweeps are included.
+
+Per-run artifacts:
+spec.json, config.yaml; console.log; status.json with PID/device/start/runtime/peak memory;
+training.jsonl; TensorBoard events (LSTM also summaries/progress.csv);
+evaluations.jsonl with success/reward/length/corridor counts and timing at each checkpoint;
+evaluation_episodes.jsonl with stage/step/episode seed/success/reward/length/corridors/reset counts;
+best/final checkpoints, best selection metadata; GTrXL final optimizer state;
+result.json with held-out best/final metrics and actual steps.
+
+Reports refreshed approximately every minute:
+table1_results.csv (mean/SEM/count, best and final endpoints), per_seed_results.csv,
+paired_intervention_effect.csv, success_comparison.png, learning_curves.png, progress.json.
+Incomplete groups are labeled with seed counts; missing runs are excluded. Learning curves are selection scores, separate from held-out success plots.
+Dependencies inherited from isolated benchmark environments. They differ from the original Colab environment; dependency snapshots and source SHA256s are saved with campaign.
+
+Verification: seven unit tests plus PPO replay agreement (<1e-5), n=1 baseline/reset exact equivalence, n=3 resets, and six full-architecture short runs covering fixed/uniform, largest memory setting, LSTM, baseline/reset, checkpoint saving and held-out evaluation. Tests and smoke outputs live in verification/ and are never included in the main reports.

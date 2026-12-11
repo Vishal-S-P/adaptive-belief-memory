@@ -1,0 +1,58 @@
+{
+  "upstream_commit": "f62051333e3c4e4dc2512fc091ede00ee8945a75",
+  "seed": 12,
+  "requested_steps": 500000,
+  "environment": {
+    "num_cubes": 1,
+    "grid_size": 3,
+    "num_subepisodes": 1,
+    "teleport_chance": 0.0,
+    "distance_penalty": -0.02,
+    "not_pick_penalty": -0.1,
+    "max_steps": 10
+  },
+  "ppo": {
+    "n_steps": 128,
+    "batch_size": 256,
+    "n_epochs": 10,
+    "learning_rate": 0.0003,
+    "ent_coef": 0.02,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "policy_kwargs": {
+      "lstm_hidden_size": 1024,
+      "net_arch": {
+        "pi": [
+          128,
+          128
+        ],
+        "vf": [
+          128,
+          128
+        ]
+      }
+    }
+  },
+  "n_envs": 8,
+  "source_hashes": {
+    "run_one_seed.py": "ff4306d2316dd2bbd65e643aab7136f06b5cae46456df31fb1888cf2ca0b096e",
+    "source/color-cube-env.py": "1d4c03e784f997855799164a80952d667fbaabc55687b32dcc83090dc60c850d",
+    "source/ppo_lstm_color_cube.py": "eff5e2827833bfc361cec61c8fee455a391c60193fac43ac5aa9989750a4f5ee"
+  },
+  "sanity": {
+    "single_cube": "passed",
+    "seeding": "passed",
+    "observation_dim": 6,
+    "observation_only_controller": "32/32"
+  },
+  "torch": "2.8.0+cu128",
+  "primary_endpoint": "final deterministic 10-step limit",
+  "secondary_endpoints": [
+    "final stochastic 10-step limit"
+  ],
+  "modifications": [
+    "Explicit Python/NumPy/torch seeding",
+    "success based on pickup count",
+    "instrumentation/checkpoints; no extra reward shaping"
+  ]
+}

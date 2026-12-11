@@ -1,0 +1,431 @@
+{
+  "upstream_repository": "https://github.com/Quartz-Admirer/Memory-retention-is-not-enough-to-master-memory-tasks-in-RL",
+  "upstream_commit": "f62051333e3c4e4dc2512fc091ede00ee8945a75",
+  "copied_sources": [
+    {
+      "file": "volatile_memory/envs.py",
+      "source_sha256": "20ae1b3e4f204f9f46c248296d3bec620efdba14cfbb2dfad730c3569750e81b",
+      "packaged_sha256": "20ae1b3e4f204f9f46c248296d3bec620efdba14cfbb2dfad730c3569750e81b",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "volatile_memory/models.py",
+      "source_sha256": "757f17cd0d44820784fd512b453e86feb5b5d95432663508a5f816104692e089",
+      "packaged_sha256": "757f17cd0d44820784fd512b453e86feb5b5d95432663508a5f816104692e089",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "volatile_memory/gtrxl_blocks.py",
+      "source_sha256": "cbb033d3d924f596b39f936ac493da2adc1be33c433e806fd93abf064891f662",
+      "packaged_sha256": "cbb033d3d924f596b39f936ac493da2adc1be33c433e806fd93abf064891f662",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "volatile_memory/train.py",
+      "source_sha256": "812b17af66ee27674fdf247ec8ba1a19c06aa4da1a0c3e624cc8464234bef478",
+      "packaged_sha256": "812b17af66ee27674fdf247ec8ba1a19c06aa4da1a0c3e624cc8464234bef478",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "volatile_memory/evaluate.py",
+      "source_sha256": "f35cd7c664456156ce875df06f04b5773719de463bfe489e3cc500894153e8e4",
+      "packaged_sha256": "f35cd7c664456156ce875df06f04b5773719de463bfe489e3cc500894153e8e4",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "volatile_memory/oracles.py",
+      "source_sha256": "617fee14117c3d442a69c5cd8f75f7701e6205bcfbfa51314e191908bf2bdff7",
+      "packaged_sha256": "617fee14117c3d442a69c5cd8f75f7701e6205bcfbfa51314e191908bf2bdff7",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "volatile_memory/reference.py",
+      "source_sha256": "67e84f8d452a7d872c392d8c47aa4bc096fbef152d8a2db887bf3f5c0f9601de",
+      "packaged_sha256": "67e84f8d452a7d872c392d8c47aa4bc096fbef152d8a2db887bf3f5c0f9601de",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "volatile_memory/simulate.py",
+      "source_sha256": "f0a3766482987a62f82e76721e4c4a12aeacaf65a6255d698c3e7a9e8df0c401",
+      "packaged_sha256": "f0a3766482987a62f82e76721e4c4a12aeacaf65a6255d698c3e7a9e8df0c401",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "volatile_memory/supervised.py",
+      "source_sha256": "2664f205632203e3384855849ca20a5f4b280206833f9873d65ff8020c664344",
+      "packaged_sha256": "2664f205632203e3384855849ca20a5f4b280206833f9873d65ff8020c664344",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "volatile_memory/navigation.py",
+      "source_sha256": "5f699349128c215e1c00950f7bdbf390dec192db40214f4232fda3976b33921b",
+      "packaged_sha256": "d0c16417980645f604cdcaa45ce61ab9b0462b1ebbd82a5b4e111a78c98e511e",
+      "modified_during_packaging": true
+    },
+    {
+      "file": "volatile_memory/navigation_policies.py",
+      "source_sha256": "4e6f087ff483260062c771e1bec574a86124a328c09c7ffff6c049f73c4403da",
+      "packaged_sha256": "4e6f087ff483260062c771e1bec574a86124a328c09c7ffff6c049f73c4403da",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "volatile_memory/report.py",
+      "source_sha256": "88084701838d065217cdd79909a0bd2ad96a2d77fbb26ef3719736095c3a5dca",
+      "packaged_sha256": "88084701838d065217cdd79909a0bd2ad96a2d77fbb26ef3719736095c3a5dca",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "volatile_memory/report_support.py",
+      "source_sha256": "224c07d1189856cceef9b27b7aaff2d569f689258c59a3c5f7ce1e77ecc1f99d",
+      "packaged_sha256": "224c07d1189856cceef9b27b7aaff2d569f689258c59a3c5f7ce1e77ecc1f99d",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "volatile_memory/poster_table.py",
+      "source_sha256": "caa275938ebd02e35ec5a108b7f4d6bc7a11d918bf72989d5688acd4fd5f8f05",
+      "packaged_sha256": "caa275938ebd02e35ec5a108b7f4d6bc7a11d918bf72989d5688acd4fd5f8f05",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "volatile_memory/tests/test_core.py",
+      "source_sha256": "65589bc7741e8373a21d40fabf53ff0c8f7c217eb92e11da15bc0473b9d4e186",
+      "packaged_sha256": "65589bc7741e8373a21d40fabf53ff0c8f7c217eb92e11da15bc0473b9d4e186",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "volatile_memory/tests/test_navigation.py",
+      "source_sha256": "e66ab1665dc23a04a7f81a72f7956ddafd5d86b3900e14c8e89f93c307bf6d6e",
+      "packaged_sha256": "e66ab1665dc23a04a7f81a72f7956ddafd5d86b3900e14c8e89f93c307bf6d6e",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "volatile_memory/trivial_cubes/model.py",
+      "source_sha256": "69974cbc9824c993ec3d6f94cb392bdbda69fe2b7ae3968395cb51c966e2c9e4",
+      "packaged_sha256": "69974cbc9824c993ec3d6f94cb392bdbda69fe2b7ae3968395cb51c966e2c9e4",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "volatile_memory/trivial_cubes/train.py",
+      "source_sha256": "2270de19e93a03fd99cdd9d15336cd68f18ff127f2c7655442ceb1a3df53a7a3",
+      "packaged_sha256": "2270de19e93a03fd99cdd9d15336cd68f18ff127f2c7655442ceb1a3df53a7a3",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "volatile_memory/trivial_cubes/legacy_models.py",
+      "source_sha256": "757f17cd0d44820784fd512b453e86feb5b5d95432663508a5f816104692e089",
+      "packaged_sha256": "757f17cd0d44820784fd512b453e86feb5b5d95432663508a5f816104692e089",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "volatile_memory/trivial_cubes/gtrxl_blocks.py",
+      "source_sha256": "cbb033d3d924f596b39f936ac493da2adc1be33c433e806fd93abf064891f662",
+      "packaged_sha256": "cbb033d3d924f596b39f936ac493da2adc1be33c433e806fd93abf064891f662",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "volatile_memory/trivial_cubes/test_suite.py",
+      "source_sha256": "b86b45cbc80614a14b579e67989170676268d58a269cd9719f1bac87869b1e18",
+      "packaged_sha256": "521fb41792f99260da331c689a2e1161b5548d0d758368b67541601f2172ba77",
+      "modified_during_packaging": true
+    },
+    {
+      "file": "volatile_memory/trivial_cubes/env.py",
+      "source_sha256": "d6a23dc9efa793976e170a14d3ab01dd6471103b10a1461f5e0d1c69d8fe3490",
+      "packaged_sha256": "d6a23dc9efa793976e170a14d3ab01dd6471103b10a1461f5e0d1c69d8fe3490",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "volatile_memory/trivial_cubes/report.py",
+      "source_sha256": "3e4486707b26195501fb440445bb1200dff0aa7a52ba2a4eee552719baa13579",
+      "packaged_sha256": "3e4486707b26195501fb440445bb1200dff0aa7a52ba2a4eee552719baa13579",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "docs/trivial-cubes-protocol.txt",
+      "source_sha256": "275eacf6947d5d5261e1553799bbf41f0ff7613215cdc0652947d6c06e21de2c",
+      "packaged_sha256": "275eacf6947d5d5261e1553799bbf41f0ff7613215cdc0652947d6c06e21de2c",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "docs/maze-protocol-historical.txt",
+      "source_sha256": "f52b9b651eeabc8412ef0032f939f1f70b39dcf8ecb4c27f1be413824c328d2e",
+      "packaged_sha256": "f52b9b651eeabc8412ef0032f939f1f70b39dcf8ecb4c27f1be413824c328d2e",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "docs/table1-protocol-historical.txt",
+      "source_sha256": "7f8e2865f61653ae8f07561241d02d28ee4e828042e3a2e30b325c432891ce68",
+      "packaged_sha256": "7f8e2865f61653ae8f07561241d02d28ee4e828042e3a2e30b325c432891ce68",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "table1_campaign/experiment.py",
+      "source_sha256": "ec8ac9eac97dbc0c55524830a8d76c85eac37149890789c1f85c12403fd70aa8",
+      "packaged_sha256": "ec8ac9eac97dbc0c55524830a8d76c85eac37149890789c1f85c12403fd70aa8",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "table1_campaign/generate_matrix.py",
+      "source_sha256": "a09914ed5245049eef3017f6aa63fca146907f1751087eec01b5164e1cbe20c0",
+      "packaged_sha256": "a09914ed5245049eef3017f6aa63fca146907f1751087eec01b5164e1cbe20c0",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "table1_campaign/base_lstm.yaml",
+      "source_sha256": "3964e9c1efb346a0ad31b4d94cd2848ef6cca9e770515253f54d83bdaa7bc96d",
+      "packaged_sha256": "3964e9c1efb346a0ad31b4d94cd2848ef6cca9e770515253f54d83bdaa7bc96d",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "table1_campaign/base_gtrxl.yaml",
+      "source_sha256": "aa2b11c64699ec0cf405136f72795e0eec23cd3b7657d7d59a29bcf64abd266d",
+      "packaged_sha256": "aa2b11c64699ec0cf405136f72795e0eec23cd3b7657d7d59a29bcf64abd266d",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "table1_campaign/tests.py",
+      "source_sha256": "6cd454d67b5b5c2d79d4490a7e07b2f20e85e817478d3541e264b483f204c021",
+      "packaged_sha256": "6cd454d67b5b5c2d79d4490a7e07b2f20e85e817478d3541e264b483f204c021",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "table1_campaign/verify_replay.py",
+      "source_sha256": "b0e4c5072154dc7d242302894995b8441e33279f10edc29ae25794fa95ebe7f2",
+      "packaged_sha256": "b0e4c5072154dc7d242302894995b8441e33279f10edc29ae25794fa95ebe7f2",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "table1_campaign/gtrxl/worker.py",
+      "source_sha256": "09b0a0f18e05274a8f0b5d885d17416b358c9cf784303ae0b90c8266281b8e2f",
+      "packaged_sha256": "09b0a0f18e05274a8f0b5d885d17416b358c9cf784303ae0b90c8266281b8e2f",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "table1_campaign/gtrxl/color_cube_wrapper.py",
+      "source_sha256": "7817cd4c8d94a04bbea72e2e5d2120e04caa6158ecc542b3e4dd8399eca85a3d",
+      "packaged_sha256": "7817cd4c8d94a04bbea72e2e5d2120e04caa6158ecc542b3e4dd8399eca85a3d",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "table1_campaign/gtrxl/model.py",
+      "source_sha256": "8634a1fb436d76da6ff92e50586b868d77a9878762677b72d7733fb01660b2c1",
+      "packaged_sha256": "8634a1fb436d76da6ff92e50586b868d77a9878762677b72d7733fb01660b2c1",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "table1_campaign/gtrxl/color_cube_env.py",
+      "source_sha256": "3d0d705cef9f596dea5f9b8d908fa73a9d0647921e3b92bf3d2f641ef8e149f7",
+      "packaged_sha256": "3d0d705cef9f596dea5f9b8d908fa73a9d0647921e3b92bf3d2f641ef8e149f7",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "table1_campaign/gtrxl/utils.py",
+      "source_sha256": "66acd923664cacee71ccca4398f5c8cc2ee3766b1760f2b77075044316d7eddc",
+      "packaged_sha256": "66acd923664cacee71ccca4398f5c8cc2ee3766b1760f2b77075044316d7eddc",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "table1_campaign/gtrxl/transformer.py",
+      "source_sha256": "538babff35c612dbfa46b9c9b16698dbac978f82768b600941813ac5f416fe2b",
+      "packaged_sha256": "538babff35c612dbfa46b9c9b16698dbac978f82768b600941813ac5f416fe2b",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "table1_campaign/gtrxl/buffer.py",
+      "source_sha256": "fab79247e16dba1d6cf4ba454b3597499a6b507753f840f395eca7b91877f9a6",
+      "packaged_sha256": "fab79247e16dba1d6cf4ba454b3597499a6b507753f840f395eca7b91877f9a6",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "table1_campaign/gtrxl/train.py",
+      "source_sha256": "1b9017989a6ca99f651d813efd9df549e7ecc5138c2d52d45d871f4f47263de3",
+      "packaged_sha256": "1b9017989a6ca99f651d813efd9df549e7ecc5138c2d52d45d871f4f47263de3",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "table1_campaign/gtrxl/trainer.py",
+      "source_sha256": "095edef6d82c0da8533d493753cf99d4dd55f860477e7ca0e682b51df1573929",
+      "packaged_sha256": "095edef6d82c0da8533d493753cf99d4dd55f860477e7ca0e682b51df1573929",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "table1_campaign/gtrxl/validate_models.py",
+      "source_sha256": "7a2ff828daf68a2c430865d969343b480593a9d12f4aee9f57b5a0077aabff28",
+      "packaged_sha256": "7a2ff828daf68a2c430865d969343b480593a9d12f4aee9f57b5a0077aabff28",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "table1_campaign/gtrxl/yaml_parser.py",
+      "source_sha256": "72ed1cac3384843cc76a6a5e80f22a4b262f991df2c0230bda9373a0bc61dbb1",
+      "packaged_sha256": "72ed1cac3384843cc76a6a5e80f22a4b262f991df2c0230bda9373a0bc61dbb1",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "table1_campaign/gtrxl/environments/endless_tmaze.py",
+      "source_sha256": "6aab76ec0a7f157cce1ea1ad9ae8f0423eb7ac29526320e9e1ca2a82df2ca71e",
+      "packaged_sha256": "6aab76ec0a7f157cce1ea1ad9ae8f0423eb7ac29526320e9e1ca2a82df2ca71e",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "table1_campaign/gtrxl/environments/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "packaged_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "table1_campaign/gtrxl/environments/endless_tmaze_env.py",
+      "source_sha256": "a19ea01d556189d4d9bec69e3cd6610faa6d11e28226031b05249daea74874a2",
+      "packaged_sha256": "a19ea01d556189d4d9bec69e3cd6610faa6d11e28226031b05249daea74874a2",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "table1_campaign/gtrxl/configs/color_cube.yaml",
+      "source_sha256": "506856c8e71ff6bd0634d36b6ea7e7f319eefe9c65dbfb5e900cad15a1eac839",
+      "packaged_sha256": "506856c8e71ff6bd0634d36b6ea7e7f319eefe9c65dbfb5e900cad15a1eac839",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "table1_campaign/gtrxl/configs/endless_tmaze.yaml",
+      "source_sha256": "3b44ac74c4913cb563a616e5ea61b23aadcc5465a87c100d6de2e86678ab85d3",
+      "packaged_sha256": "3b44ac74c4913cb563a616e5ea61b23aadcc5465a87c100d6de2e86678ab85d3",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "table1_campaign/ppo_lstm/endless_tmaze.py",
+      "source_sha256": "6aab76ec0a7f157cce1ea1ad9ae8f0423eb7ac29526320e9e1ca2a82df2ca71e",
+      "packaged_sha256": "6aab76ec0a7f157cce1ea1ad9ae8f0423eb7ac29526320e9e1ca2a82df2ca71e",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "table1_campaign/ppo_lstm/conf_endless.py",
+      "source_sha256": "f0ecd2130e6de09ded1dc4d468ef938b42b4df35f2ad4c1fa61ef1d7250eea34",
+      "packaged_sha256": "f0ecd2130e6de09ded1dc4d468ef938b42b4df35f2ad4c1fa61ef1d7250eea34",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "table1_campaign/ppo_lstm/ppo_lstm_color_cube.py",
+      "source_sha256": "eff5e2827833bfc361cec61c8fee455a391c60193fac43ac5aa9989750a4f5ee",
+      "packaged_sha256": "eff5e2827833bfc361cec61c8fee455a391c60193fac43ac5aa9989750a4f5ee",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "table1_campaign/ppo_lstm/config_endless.yaml",
+      "source_sha256": "723037675b4489ce159ee28c17c61f10d7ea49361cad049286097c07ca03cc3c",
+      "packaged_sha256": "723037675b4489ce159ee28c17c61f10d7ea49361cad049286097c07ca03cc3c",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "table1_campaign/ppo_lstm/endless_tmaze_env.py",
+      "source_sha256": "2a78242003264a58b15de260493cfa22a622d1440e1898208427426603eb592c",
+      "packaged_sha256": "2a78242003264a58b15de260493cfa22a622d1440e1898208427426603eb592c",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "table1_campaign/ppo_lstm/color-cube-env.py",
+      "source_sha256": "1d4c03e784f997855799164a80952d667fbaabc55687b32dcc83090dc60c850d",
+      "packaged_sha256": "1d4c03e784f997855799164a80952d667fbaabc55687b32dcc83090dc60c850d",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "table1_campaign/ppo_lstm/validate_ppo_lstm.py",
+      "source_sha256": "5cbf85d041ace4f6ff5364f8610c6313e34ebc2410f98d6382685b859a6725bd",
+      "packaged_sha256": "5cbf85d041ace4f6ff5364f8610c6313e34ebc2410f98d6382685b859a6725bd",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "table1_campaign/ppo_lstm/ppo_lstm_endless.py",
+      "source_sha256": "dc25364861405a5098866e597f40eb1269c018bb978d9af3864300baeb074114",
+      "packaged_sha256": "dc25364861405a5098866e597f40eb1269c018bb978d9af3864300baeb074114",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "table1_campaign/ppo_lstm/yaml_parser.py",
+      "source_sha256": "3e49f606af64676228e18c4c0b8325b34ab2512e149af01493a31b23ef3e463e",
+      "packaged_sha256": "3e49f606af64676228e18c4c0b8325b34ab2512e149af01493a31b23ef3e463e",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "table1_campaign/ppo_lstm/environments/endless_tmaze.py",
+      "source_sha256": "6aab76ec0a7f157cce1ea1ad9ae8f0423eb7ac29526320e9e1ca2a82df2ca71e",
+      "packaged_sha256": "6aab76ec0a7f157cce1ea1ad9ae8f0423eb7ac29526320e9e1ca2a82df2ca71e",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "table1_campaign/ppo_lstm/environments/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "packaged_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "table1_campaign/ppo_lstm/environments/endless_tmaze_env.py",
+      "source_sha256": "a19ea01d556189d4d9bec69e3cd6610faa6d11e28226031b05249daea74874a2",
+      "packaged_sha256": "a19ea01d556189d4d9bec69e3cd6610faa6d11e28226031b05249daea74874a2",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "reference_sb3/run_one_seed.py",
+      "source_sha256": "ff4306d2316dd2bbd65e643aab7136f06b5cae46456df31fb1888cf2ca0b096e",
+      "packaged_sha256": "ff4306d2316dd2bbd65e643aab7136f06b5cae46456df31fb1888cf2ca0b096e",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "reference_sb3/source/color-cube-env.py",
+      "source_sha256": "1d4c03e784f997855799164a80952d667fbaabc55687b32dcc83090dc60c850d",
+      "packaged_sha256": "1d4c03e784f997855799164a80952d667fbaabc55687b32dcc83090dc60c850d",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "recorded_results/reference_sb3/config.json",
+      "source_sha256": "df8e4e1e6269fd7de9e1563a6c3cc60166fa2c8dbf698594e5ccbb120df834e0",
+      "packaged_sha256": "df8e4e1e6269fd7de9e1563a6c3cc60166fa2c8dbf698594e5ccbb120df834e0",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "recorded_results/reference_sb3/status.json",
+      "source_sha256": "31b2a2d6111048cc93dea38edc9030f267bc52d8f6bcd1694970955cc5848d8c",
+      "packaged_sha256": "31b2a2d6111048cc93dea38edc9030f267bc52d8f6bcd1694970955cc5848d8c",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "recorded_results/reference_sb3/final_10_deterministic.json",
+      "source_sha256": "082fdaaa6a82b6a5a7cae2c4a38603503ef39907c68704d2d12f1c87c6203c60",
+      "packaged_sha256": "082fdaaa6a82b6a5a7cae2c4a38603503ef39907c68704d2d12f1c87c6203c60",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "recorded_results/reference_sb3/final_10_stochastic.json",
+      "source_sha256": "6c304d75d0399569a1f7baea4bcf449d4f483c66ce49fc9f7a205ee5224f9b3e",
+      "packaged_sha256": "6c304d75d0399569a1f7baea4bcf449d4f483c66ce49fc9f7a205ee5224f9b3e",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "recorded_results/reference_sb3/validation.jsonl",
+      "source_sha256": "38fc8bdad32203488b775350b9acac585822edf206c0421054886ddcfa6df1b2",
+      "packaged_sha256": "38fc8bdad32203488b775350b9acac585822edf206c0421054886ddcfa6df1b2",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "recorded_results/C/per_seed.csv",
+      "source_sha256": "4f02e2242b90fb7c0301eaa2dd53f7d2d882876a5643e43537cfdafb96d02d33",
+      "packaged_sha256": "4f02e2242b90fb7c0301eaa2dd53f7d2d882876a5643e43537cfdafb96d02d33",
+      "modified_during_packaging": false
+    },
+    {
+      "file": "recorded_results/D/per_seed.csv",
+      "source_sha256": "2258c85405ec665b2ced2f17d9b5686228862fe902c24a0d90aedd99e87dc28b",
+      "packaged_sha256": "39397a0306c6277eb9dc4d305fc07c93e9ed4b5631c5b21a2201d0d85c8ab6c7",
+      "modified_during_packaging": true
+    },
+    {
+      "file": "recorded_results/E/original_all_variants_summary.csv",
+      "source_sha256": "a21b59d1375fa01305b7d4d9928893d08cb64417ac2116445e58467b8cc7f826",
+      "packaged_sha256": "a21b59d1375fa01305b7d4d9928893d08cb64417ac2116445e58467b8cc7f826",
+      "modified_during_packaging": false
+    }
+  ],
+  "recorded_training_snapshot_checks": {
+    "C_navigation": "Training sources matched the saved overnight_poster_v2 snapshot.",
+    "D": "Environment, models, trainer and evaluator matched volatile_main_v1; report.py had later plotting changes.",
+    "E": "env.py, model.py, train.py, legacy_models.py, gtrxl_blocks.py byte-identical to the completed campaign snapshot."
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "episodes": 1024,
+  "success": 0.5517578125,
+  "mean_return": 0.49805665016174316,
+  "mean_pickups": 0.5517578125,
+  "mean_steps": 5.708984375,
+  "mean_event_rate": 0.0,
+  "episodes_with_predecision_moves": 0.0
+}

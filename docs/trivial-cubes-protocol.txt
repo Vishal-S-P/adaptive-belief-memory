@@ -1,0 +1,61 @@
+FULL TRIVIAL COLOR-CUBES STUDY — 2026-12-10
+
+Scope:7 models x2 tasks x5 training seeds(0..4)=70 independent final runs,
+4,000,000 environment steps each, completing the final rollout. No success gate,
+no early stopping, no replacement of failures with successful seeds. Negative
+results are retained. This is a controlled study on simplified tasks, not a
+reproduction of the original paper's Medium/Extreme results or original PPO code.
+
+Both tasks:3x3 grid,1cube,1pickup,10step finite horizon. Start in center; initial
+cube location uniform over9cells. Five actions:four cardinal moves and interact.
+Standard:static cube,exact initial map only; no teleportation.
+Volatile:each episode draws silent-move event probability loguniform[.005,.05].
+At each step the cube may move to a different cell; observation independently
+appears with probability.5 and reports its correct cell with probability.7,
+otherwise a uniformly sampled wrong cell. This includes the initial observation.
+This custom volatile condition changes observation noise/availability as well as
+dynamics, so its performance gap alone does not isolate the effect of volatility.
+Ten-step episodes often contain no switch; this limits claims about adaptation.
+
+Shared observation:12D=(normalized agent row/column,one target-color bit,9D
+one-hot report or zero when absent). No true cube location,move rate,previous
+reward,or action is supplied as a feature. Raw true states are saved only for
+offline analysis. Original general/GTrXL reward convention, no shaping and no
+extra boundary penalty. Training and evaluation use the same original rewards.
+
+Models:LSTM128,GRU128,diagonal SSM128,GTrXL(2blocks,64embedding,4heads,cache64),
+original ABM with learned emission, informed ABM, informed single-rate ABM.
+The diagonal SSM is the earlier learned exponential-decay baseline, not a full
+S4/Mamba/FFM implementation. All use actor/value head[128,64] and the same direct
+agent-position/target bypass. Parameter counts are saved, not matched.
+ABM:6hazard hypotheses,9hidden cells. Informed uses known sensor loglikelihood
+plus zero-initialized trainable residual. Single-rate has one trainable scalar
+hazard shared by all6rows, constant within an episode. These variants disclose
+the additional sensor-model information and cannot be called purely learned ABM.
+ABM uniform-redraw transition is approximate:the environment excludes the old
+cell when moving. No exact-Bayes-optimal-agent claim is made.
+
+Shared PPO:64complete episodes/rollout,4epochs,16episodes/minibatch,Adam3e-4,
+eps1e-5,gamma.99,GAE.95,clip.2,gradclip.5,entropy.02 constant,value-MSE weight.25.
+Plain-reward profile for every model; no hyperparameter/profile selection from
+these test results. Five fresh initializations; no warm starts or curriculum.
+Training episode seeds2500000000+seed*10000000+update*64+episode_index.
+Validation128fixed episodes4300000+ every250k steps; monitoring only.
+Primary endpoint:FINAL deterministic checkpoint,1024episodes3500000000+.
+Volatile policies also evaluated without retraining at rates.001,.02,.2 on the
+same fresh test seeds, with noise/glimpse settings unchanged. No test tuning.
+Mean and sample SEM across training seeds. Preserve per-episode observations,
+actions,rewards,masks,hidden states,moves,trainingJSONL,checkpoints,configuration,
+source hashes,CSV,LaTeX and color-accessible PDF/SVG/PNG plots.
+
+Hardware concurrency may be adjusted using a throughput-only benchmark with
+separate seed99 and no final evaluation. Scientific budgets/settings unchanged.
+Existing experiments are preserved. New runs use free GPU slots; no unrelated
+processes are terminated. Execution errors are recorded and stop new dispatch
+for diagnosis; low scores do not stop the queue.
+
+Frozen scheduling decision:up to4jobs/GPU,at most2GTrXL/GPU;GTrXL dispatch
+priority. Throughput-only benchmark on oneRTX3090,20ksteps/volatile run:
+1job343steps/s aggregate,2jobs660,4jobs1267;seed99;no final tests.
+The cap distributes long GTrXL jobs while other architectures fill free slots.
+These short-run rates are not a guarantee of late-training throughput.

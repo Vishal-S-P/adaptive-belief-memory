@@ -1,0 +1,14 @@
+{
+  "episodes": 100,
+  "success": 0.02,
+  "mean_return": -0.6941999999999996,
+  "first_count": 100,
+  "first_correct": 25,
+  "first_accuracy": 0.25,
+  "changed_count": 26,
+  "changed_correct": 13,
+  "changed_accuracy": 0.5,
+  "repeated_count": 20,
+  "repeated_correct": 11,
+  "repeated_accuracy": 0.55
+}

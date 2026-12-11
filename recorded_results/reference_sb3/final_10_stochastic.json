@@ -1,0 +1,11 @@
+{
+  "episodes": 100,
+  "horizon": 10,
+  "deterministic": false,
+  "success": 1.0,
+  "mean_return": 0.9814,
+  "mean_pickups": 1.0,
+  "mean_steps": 2.38,
+  "blocked_fraction": 0.01680672268907563,
+  "original_metric_false_positives": 0
+}
